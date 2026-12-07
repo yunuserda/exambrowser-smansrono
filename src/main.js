@@ -1,7 +1,7 @@
 // URL Konfigurasi
-const URL_API = "https://smansrono.sch.id/link-ujian/proses_hukuman.php";
-const URL_GET_LINK = "https://smansrono.sch.id/link-ujian/get_sat.php";
-const API_KEY = "SMANSRONO_SECRET_2026";
+const URL_API = "https://smantegofficial.sch.id/link-ujian/proses_hukuman.php";
+const URL_GET_LINK = "https://smantegofficial.sch.id/link-ujian/get_sat.php";
+const API_KEY = "SMANTEG_SECRET_2026";
 
 // Elemen DOM
 const layoutRegistrasi = document.getElementById('layout-registrasi');
